@@ -1,3 +1,18 @@
+# What is this tool about
+The tool is a very simple way to automatically connect printers hosted on an on-premises print server to devices that are managed using Microsoft Intune. The tool supports machine and user based configuration while using only user credentials for connections. 
+
+# How does it work
+This is how the Intune Printer Mapping checks for new printers:
+* In Intune Printer Mapping tool checks wether the network configuration has changed and if so
+* Will try to connect the drives up to 5 times.
+* When 5 tries are used up the Intune Printer Mapping will go to sleep and wait until another network configuration change will occur.
+
+## Prerequisites
+For the tool to work you have to:
+* Configure seamless sso to on-premises ressources (For example using this way: <a href="https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust">Cloud Kerberos trust deployment guide</a>)
+* The printer driver needs to be installed on the managed device.
+* Print permissions are granted to the user who connect the printer.
+
 ### Deploy the App using the "Microsoft Store app (new)" app type
 The easiest way to deploy the Intune Printer Mapping agent is to use the Microsoft Store app (New) type in Intune. This way you will always get the latest release and automatic updates through the Microsoft Store and reduce service tasks.
 
