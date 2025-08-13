@@ -78,13 +78,13 @@ Navigate to **User Configuration** > **Intune Printer Mapping** > **Drives** > *
 > If you just configured the new ploicy you should wait a few minutes or you can trigger a manual sync in the company portal or restart your device to get the newest configurations.
 
 # Troubleshooting
-## A network drive does not show up
-* Check wether the drive letter is already in use by another drive (USB drive or hard disk).
-* The configured path may not be connected or not accessible
-* There may be a problem with the permissions on the network path. The user may not have permission to access the location. You can verify this by entering the network path in the explorer address bar and see if it can be accessed.
+## A printer does not show up
+* Check wether the drivers are already installed (The tool does not do that for you).
+* The configured path may not be accessible
+* There may be a problem with the permissions. The user may not have the print permission on the printer object on the on-premises printer server. Note that all printer connections done with user permissions (Even those for machines).
 
 ## How can I verify that the configuration is already active?
-You check the following registry key: `HKEY_CURRENT_USER\Software\Policies\weatherlights.com`
+You check the following registry key: `HKEY_CURRENT_USER\Software\Policies\weatherlights.com` and `HKEY_LOCAL_MACHINE\Software\Policies\weatherlights.com`
 
 ## Where can I find the log files in case I need to do some more debugging?
-You can find the log in the following folder: `%LOCALAPPDATA%\Packages\HaukeGtze.IntuneNetworkDriveMapping_6bk20wvc8rfx2\LocalCache\Roaming\weatherlights\NetworkShareMapper`.
+You can find the log in the following folder: `%LOCALAPPDATA%\Packages\HaukeGtze.IntunePrintMapping_6bk20wvc8rfx2\LocalCache\Roaming\weatherlights.com`.
