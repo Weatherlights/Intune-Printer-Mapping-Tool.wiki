@@ -56,14 +56,14 @@ Navigate to **Devices** > **Windows** > **Configuration** > **Policies** > **Cre
 Navigate to **Machine Configuration** > **Intune Printer Mapping** > **Configuration** > **Enable Intune Printer Mapping**
 - **Value:** Enabled
 
-> **Important:** You must set this value in each Intune Printer Mapping policy so that the tool can interpret and apply it. 
+> **Important:** You must set this value in each Intune Printer Mapping policy otherwise the Intune Printer Mapping tool will not map any printer.
 
-Navigate to **User Configuration** > **Intune Printer Mapping** > **Drives** > **Drive X**
-- **Path:** \\\Path\to\your\Share
+Navigate to **User Configuration** > **Intune Printer Mapping** > **Printers** > **Printer operation 0**
+- **Path:** \\\Path\to\your\Printer
+- **Operation:** Select _**Add**_ if you want to install the printer or _**Delete**_ if you want to remove the printer connection.
+- **SetDefault:** Sets the printer as default printer.
 
->***Important:** Provide a username and password only if authentication should be done with a dedicated user. Do not supply any values if passthrough authentication should be used **(recommended)**.*
-
-> You can configure multiple Intune Printer Mappings in one policy.
+> You can configure multiple printer connections in one policy. Use _**User Configurations**_ if you want to assign printers in the user context and _**Machine Configurations**_ if you want to assign the printer to all users on the device _(However each user must still have permission to access the printer since all connections are user initiated)_.
 
 2. Assign the created policy to a suitable group.
 
@@ -71,9 +71,9 @@ Navigate to **User Configuration** > **Intune Printer Mapping** > **Drives** > *
 
 1. Check that the application Intune Printer Mapping is already installed.
 
-> You'll find the application at the start menu with the name "Laufwerke verbinden".
+> You'll find the application at the start menu with the name "Intune Printer Mapping".
 
-2. Check the currently mapped network drives in your explorer.
+2. Check the currently mapped printers in your settings app.
 
 > If you just configured the new ploicy you should wait a few minutes or you can trigger a manual sync in the company portal or restart your device to get the newest configurations.
 
