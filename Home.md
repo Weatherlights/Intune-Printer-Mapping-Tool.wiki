@@ -13,6 +13,8 @@ For the tool to work you have to:
 * The printer driver needs to be installed on the managed device.
 * Print permissions are granted to the user who connect the printer.
 
+## Deployment guide
+
 ### Deploy the App using the "Microsoft Store app (new)" app type
 The easiest way to deploy the Intune Printer Mapping agent is to use the Microsoft Store app (New) type in Intune. This way you will always get the latest release and automatic updates through the Microsoft Store and reduce service tasks.
 
