@@ -14,7 +14,7 @@ The Intune Printer Mapping App will register itself as an automatic startup app.
 
 You can create a new restriction profile or use an existing one. To permit the app you have to go into the App Store section and enter the following value to the startup apps textarea:
 
-<em>HaukeGtze.IntuneNetworkDriveMapping_6bk20wvc8rfx2</em>
+<em>HaukeGtze.IntunePrinterMapping_6bk20wvc8rfx2</em>
 <img src="https://github.com/Weatherlights/Intune-Network-Drive-Mapping-Tool/blob/7279c1542c8f514511c25afbfe58b4bd7061d54c/Documentation/img/configurestartup.png" alt="Configure startup app"/>
 
 
