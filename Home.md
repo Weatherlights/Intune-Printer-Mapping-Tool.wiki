@@ -4,7 +4,7 @@ The tool is a very simple way to automatically connect printers hosted on an on-
 # How does it work
 This is how the Intune Printer Mapping checks for new printers:
 * In Intune Printer Mapping tool checks wether the network configuration has changed and if so
-* Will try to connect the drives up to 5 times.
+* Will try to connect the drives up to 15 times.
 * When 5 tries are used up the Intune Printer Mapping will go to sleep and wait until another network configuration change will occur.
 
 # Prerequisites
