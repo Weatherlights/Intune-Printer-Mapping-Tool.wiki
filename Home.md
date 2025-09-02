@@ -36,7 +36,7 @@ You can create a new restriction profile or use an existing one. To permit the a
 
 
 ### Import a new ADMX template in Microsoft Intune.
-1. Download the  [latest archive](https://github.com/Weatherlights/Intune-Printer-Mapping/releases) which includes the needed .admx and .adml files.
+1. Download the  [latest archive](https://github.com/Weatherlights/Intune-Printer-Mapping-Tool/releases) which includes the needed .admx and .adml files.
 2. Unpack the downloaded archive. It contains the following two files:
 - **Intune Printer Mapping.admx**: administrative template
 - **Intune Printer Mapping.adml**: language file for administrative template
